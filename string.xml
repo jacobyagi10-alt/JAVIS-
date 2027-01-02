@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JAVIS AI</string>
+    <string name="web_url">YOUR_EXISTING_JAVIS_WEB_APP_URL</string>
+</resources>
